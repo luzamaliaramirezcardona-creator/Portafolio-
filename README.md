@@ -18,7 +18,7 @@ También incluye un botón para exportar el portafolio a PDF con el formato de i
 
 No necesita instalación ni servidor. Abre `index.html` en cualquier navegador.
 
-La foto de perfil está incluida dentro del mismo `index.html`, así que el archivo funciona solo, sin depender de la carpeta `assets`. La carpeta `assets` guarda la foto original en alta resolución como respaldo.
+La foto de perfil está incluida dentro del mismo `index.html`, así que el archivo funciona solo, sin depender de imágenes externas.
 
 ## Publicarlo con GitHub Pages
 
